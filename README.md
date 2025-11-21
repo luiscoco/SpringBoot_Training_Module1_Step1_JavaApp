@@ -57,3 +57,7 @@ Added exec plugin config so Maven knows your entry point.
 You can now run the app with the simple **mvn exec:java** (or **mvn spring-boot:run** if you prefer).
 
 If the Jansi/Unsafe warnings bother you, set **MAVEN_OPTS="--enable-native-access=ALL-UNNAMED"**, otherwise they’re harmless.
+
+<img width="864" height="583" alt="image" src="https://github.com/user-attachments/assets/a13757a1-fa83-437f-bde2-8fd9a77457eb" />
+
+
